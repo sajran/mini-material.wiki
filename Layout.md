@@ -1,8 +1,8 @@
 Classes:
-* page
-  * page__header 
-  * page__content
-  * page__footer
+* `page`
+  * `page__header `
+  * `page__content`
+  * `page__footer`
 
 Example:
 ```
